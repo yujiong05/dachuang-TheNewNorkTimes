@@ -1,0 +1,146 @@
+--- Page 1 ---
+China Launches Satellite in Bid to Lead Quantum Research
+
+Wong, Edward
+
+New York Times (1923-); Aug 17, 2016; ProQuest Historical Newspapers: The New York Times with Index
+
+pg. A5
+
+China Launches Satellite in Bid to Lead Quantum Research
+
+By EDWARD WONG
+
+BEIJING — China launched the
+world’s first quantum communi-
+cations satellite from the Gobi
+Desert early Tuesday, a major
+step in the country’s bid to be at
+the forefront of quantum re-
+search, which could lead to new,
+completely secure methods of
+transmitting information.
+
+Researchers hope to use the
+satellite to beam communications
+
+Kenneth Chang contributed re-
+porting from New York. Karoline
+Kan contributed research from
+Beijing.
+
+from space to earth with quantum
+technology, which employs pho-
+tons, or particles of light. That
+type of communication could
+prove to be the most secure in the
+world, invulnerable to hacking.
+Scientists and security experts in
+many countries are studying the
+technology.
+
+The satellite is expected to cir-
+cle the earth every 90 minutes af-
+ter entering orbit at an altitude of
+about 310 miles, according to a re-
+port by Xinhua, the state news
+agency.
+
+China’s many high-tech scien-
+tific endeavors, including its am-
+bitious space program, have enor-
+
+mous backing from the central
+government. The country’s 13th
+Five-Year Pian, an economic blue-
+print that was announced in
+March, listed quantum technol-
+ogy as a focal point for research
+and development.
+
+Traditional communications sa-
+tellites send signals using radio
+waves, But a quantum communi-
+cation satellite uses a crystal that
+produces a pair of entangled pho-
+tons whose properties remain en-
+twined even as one js transmitted
+over a large distance. Messages
+could be sent by manipulating
+these properties.
+
+An article about the Chinese
+
+program published by the journal
+Nature in July said any tinkering
+with quantum communications
+would be detectable, which is why
+the methad is secure. “Two par-
+ties can communicate secretly,”
+the article said, and could be “safe
+in the knowledge that any eaves-
+dropping would leave its mark.”
+
+If China succeeds in its satellite
+launch, the article said, that could
+mean many more such Chinese
+satellites in orbit, “which will to-
+gether create a super-secure com-
+munications network, potentially
+linking people anywhere.”
+
+“But groups from Canada, Ja-
+pan, Italy and Singapore also have
+
+plans for quantum space experi-
+ments,’ the article said.
+
+While the communication
+would be unbreakable, the data
+transmission rate would also, at
+least at first, be glacial, more akin
+to the telegraph than the internet.
+
+The Chinese researchers hope
+to use the satellite and quantum
+communications to establish se-
+cure transmissions between two
+ground sites. In theory, the satel-
+lite can provide the connection be-
+tween them. The first major link in
+China would be between Beijing
+and Shanghai, and might open
+this year, according to Xinhua.
+
+The satellite, which weighs
+over 1300 pounds, is called Quan-
+tum Experiments at Space Scale,
+or Quess, and nicknamed Micius,
+
+Reproduced with permission of the copyright owner. Further reproduction prohibited without permission.
+
+after a Chinese philosopher and
+scientist in the fifth century B.C.
+
+Pan Jianwei, the chief scientist
+of the quantum satellite project,
+told Xinhua earlier that the overall
+project involved building four
+ground stations for quantum com-
+munication and one station in
+space for experimental quantum
+teleportation.
+
+A 2012 article in Nature said Mr.
+Pan was in his early 30s when, in
+2001, he set up China's first labora-
+tory for manipulating the quan-
+tum properties of photons.
+
+“The lucky thing was that, in
+2000, the economy of China
+started to grow, so the timing was
+suddenly right to do good sci-
+ence,” Nature quoted him as say-
+ing.
+

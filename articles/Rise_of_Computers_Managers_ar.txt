@@ -1,0 +1,221 @@
+--- Page 1 ---
+Rise of Computers: Managers are turning to data-crunching machines to ...
+
+Stevenson, Alexandra
+
+New York Times (1923-); Nov 15, 2016; ProQuest Historical Newspapers: The New York Times with Index
+
+pg. F6
+
+NEXT GENERATION OF HEDGE FUND STARS
+
+Rise of Computers
+
+Managers are turning to data-crunching
+machines to make decisions that used to
+
+be left to humans.
+
+By ALEXANDRA STEVENSON
+
+Every five minutes a satellite captures im-
+ages of China’s biggest cities from space.
+Thousands of miles: away in California, a
+computer looks at the shadows of the build-
+ings in the images and draws a conclusion:
+China’s real estate boom is slowing.
+
+Traders at BlackRock, the money man-
+agement giant, then use the data to help
+choose whether to buy or sell the stocks of
+Chinese developers. “The machine is able
+to deal with some of the very complex deci-
+sions,” said Jeff Shen, co-chief investment
+officer at Scientific Active Equity, Black-
+Rock’s quantitative trading, or quant, arm
+in San Francisco.
+
+The future star of the hedge fund industry
+is not the next William A. Ackman, Carl C.
+Icahn or George Soros. Rather, it is a com-
+puter like the one at Scientific Active Equi-
+ty, which sifts through data like satellite im-
+ages from China every day.
+
+Math whizzes have long dominated the
+hedge fund universe, but until recently, only
+a handful of well-known firms like Renais-
+sance Technologies, the D. E. Shaw Group
+and AQR Capital Management used mathe-
+matical models and computers to plot out
+trading techniques. And other than the oc-
+casional blowup, as when Long-Term Capi-
+tal Management went bust in spectacular
+fashion in 1998 after its models failed to fac-
+tor in the possibility of a Russian govern-
+ment debt default, the world of quantitative
+trading has remained out of the limelight.
+
+Now, as the financial world faces dismal
+yeturns and investor criticism over high
+fees, hedge fund managers are turning to
+computers to make decisions that used to
+be left to humans about which stocks to buy
+and sell, for example. Celebrity investors
+like Mr. Ackman are slowly being replaced
+by teams of Ph.D. holders who develop
+mathematical equations for trading and
+systems to scrape huge sets of data for pat-
+terns.
+
+For instance, the billionaire investor Paul
+Tudor Jones, who runs the Tudor Invest-
+ment Corporation, needed to make changes
+after investors pulled more than $2 billion
+from his firm, which now manages $10.6 bil-
+lion. So he cut staff and brought in math-
+ematicians and scientists to build up an an-
+alytical team. Other hedge funds havemade
+similar moves.
+
+“We're seeing a kind of bifurcation among
+
+Reproduced with permission of the copyright owner. Further reproduction prohibited without permission.
+
+hedge funds, with some moving towards
+more quant-driven or automated style,
+while others are turning towards a more
+‘long-only’ model, where they are judged on
+longer-term investment performance,” said
+Craig Coben, global'head of equity capital
+markets at Bank of America Merrill Lynch.
+
+Big institutional investors are also divert-
+ing more money to the hedge fund firms
+that use computer-driven hedge fund strat-
+egies.
+
+While the hedge fund industry in recent
+months has suffered the biggest quarterly
+outflow since the financial crisis, investors
+continue to allocate money to hedge funds
+that use computer-driven strategies. In-
+vestors have put $7.9 billion into quantita-
+tive hedge funds this year, and the universe
+of hedge funds devoted to these strategies
+has more than doubled, to $900 billion from
+$408 billion seven years ago, according to
+Hedge Fund Research.
+
+More broadly, money flowing out of the
+
+Blocked due to copyright.
+
+See full page image or
+microfilm.
+
+hedge fund industry as a whole comes at a
+time when performance has been disap-
+pointing. The Hedge Fund Research Com-
+posite Index, the broadest gauge of hedge
+fund performance, has lagged the Standard
+& Poor’s 500-stock index this year, gaining
+44 percent through the end of September
+compared with the index’s 4 percent gain
+over the same period, accounting for re-
+invested dividends.
+
+“Frankly, we expect to see assets move
+from human managers to machine manag-
+ers,” Tony James, chief operating officer of
+Blackstone, told investors in August. The
+Blackstone Alternative Asset Management
+arm, which manages $70 billion in hedge
+fund investments, is a big investor in quant-
+related hedge fund firms and has put bil-
+lions of dollars toward these firms in recent
+years. The division now has $10 billion in-
+vested in quant-dedicated hedge fund
+firms, according to one person with direct
+knowledge of the firm; it has not publicly re-
+
+‘CHRISTINA CHUNG
+
+The hedge fund industry
+in recent months has
+suffered the biggest
+quarterly outflow since
+the financial crisis, but
+investors continue to
+allocate money to
+computer-driven
+strategies.
+
+leased the number.
+
+Some industry observers warn that
+hedge funds building out new quant arms
+may simply be trying to capture investor
+money that is flowing into the strategy. But
+veterans in the quant world see the trend as
+an indication that the industry is finally
+catching up to other industries in which
+technology has disrupted businesses.
+
+“The portfolio investment industry has
+been relatively late to adopting technology,”
+said Philippe Jordan, the president of Capi-
+tal Fund Management, a 25-year-old quant
+hedge fund firm that manages $6.9 billion.
+“Finance is deeply conservative in nature,”
+he added.
+
+Capital Fund Management has 160 em-
+ployees, including 40 scientists, most of
+whom hold Ph.D.s in physics; 75 employees
+are focused on information technology, 20 of
+which are in data management. Like other
+types of hedge funds, the firm has a re-
+search department. The only difference is
+that at Capital Fund Management, the ana-
+lysts who conduct research approach the
+work more like academics, and ideas are
+peer-reviewed.
+
+With more investor money going toward
+firms that build models to trade on, there is
+sorne concern that these models will begin
+to look similar, potentially resulting in over-
+crowding. That could be a problem if there
+is a sudden event that drives everyone to
+start selling at the same time, something
+that happened during the “quant crunch” in
+the summer of 2007. Over one week in Au-
+gust, AQR Capital Management, D. E. Shaw
+and Renaissance Technologies were all hit
+with huge losses as the housing market be-
+gan to show signs of collapse. With similar
+models and huge positions, the losses each
+firm suffered were amplified.
+
+Mr. Shen at BlackRock thinks there are
+fewer risks this time around. “The diversity
+of data allows people to do a lot of different
+things,” he said.
+
+Back in his San Francisco office, employ-
+ees are using computers to create models
+for parsing the scripts from corporate quar-
+terly financial earnings calls. At times,
+these computers are thinking faster than
+those who are using them.
+
+“The machines are certainly doing more
+and more, so humans should worry there is
+ahuman replacement factor,” Mr. Shen said.
+
+“But,” he added, “ultimately I do think it
+is the human who creates the machine and
+these techniques.”
+
+

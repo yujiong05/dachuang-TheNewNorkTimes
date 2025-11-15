@@ -1,0 +1,479 @@
+--- Page 1 ---
+GREG ROBINSON/VIRGIN ORHIT, VIA ASSOCIATED PRESS
+
+Modest Launch Is Giant Leap
+
+The liftoff of a small rocket on Sunday could mark the
+beginning of a new era as a host of companies jockey to
+provide transportation to space. Page B2.
+
+
+--- Page 2 ---
+TECHNOLOGY
+
+Space Launch Firms
+Start Small Today
+To Go Big Tomorrow
+
+By KENNETH CHANG
+
+Asmall rocket from a little-known company lifted off on Sunday
+from the east coast of New Zealand, carrying aclutch of tiny satel-
+lites. That modest event — the first commercial launch by an
+American-New Zealand company known as Rocket Lab — could
+mark the beginning of a new era in the space business, where
+countless small rockets take off from spaceports around the
+world. This miniaturization of rockets and spacecraft places outer
+space within reach of a broader swath of the economy.
+
+‘The rocket, called the Electron,
+isa mere sliver compared with the
+giant rockets that Elon Musk, of
+SpaceX, and Jeffrey P. Bezos, of
+Blue Origin, envisage using to
+send people into the solar system.
+The Electronis just 56 feet tall and
+can carry only 500 pounds into
+space.
+
+But Rocket Lab is aiming for
+markets closer to home.
+
+“We're FedEx,” said Peter
+Beck, the New Zealand-born
+founder and chief executive of
+Rocket Lab. “We're a little man
+that delivers a parcel to your
+door”
+
+Behind Rocket Lab, a host of
+start-up companies are also jock-
+eying to provide transportation to
+space for a growing number of
+small satellites. The payloads in-
+clude constellations of telecom-
+munications satellites that would
+provide the world with ubiquitous
+internet access.
+
+The payload of this mission,
+which Rocket Lab whimsically
+named “It’s Business Time,” of-
+fered a glimpse of this future: two
+ship-tracking satellites for Spire
+Global; a small climate- and envi-
+ronment-monitoring satellite for
+GeoOptics; a small probe built by
+high school students in Irvine,
+Calif, and a demonstration ver-
+sion of a drag sail that would pull
+defunct satellites out of orbit.
+
+Space Angels, a space-business
+investment firm, is tracking 150
+small launch companies. Chad
+Anderson, Space Angel's chief ex-
+ecutive, said that although the
+vast majority of these companies
+will fail, a small yroup possess the
+financing and engineering where-
+withal to zet off the ground.
+
+Each company on Mr. Ander-
+son’s list proffers its own twist in
+business plan or capability: Vec-
+tor Launch Inc. aims for mass pro-
+duction; Virgin Orbit, a piece of
+Richard Branson’s business em-
+pire, will drop its rockets from the
+bottom of a 747 at 35,000 feet up;
+Relativity Space plans to use a3-D
+printer to make almost all pieces
+of its rockets; Firefly Aerospace
+will offer a slightly larger rocket in
+a bet that the small satellites will
+grow a bit in size and weight; and
+Gilmour Space Technologies is a
+rare Australian aerospace com-
+pany. There’s also Astra Space
+Inc., which is operating in stealth
+mode like a Silicon Valley start-up,
+saying nothing about what is do-
+ing.
+
+Business is getting smaller
+Rockets are shrinking because
+satellites are shrinking.
+
+In the past, hulking telecom-
+munications satellites hovered
+22,000 miles above the Equator in
+
+what is known as a geosyn-
+chronous orbit, where a satellite
+continuously remains over the
+same spot on Earth. Because
+sending a satellite there was so
+expensive, it made sense to pack
+as much as possible into each one.
+
+Advances in technology and
+computer chips have enabled
+smaller satellites to perform the
+same tasks as their predecessors.
+And constellations of hundreds or
+thousands of small satellites, or-
+biting at lower altitudes that are
+easier to reach, can mimic the ca-
+pabilities once possible only from
+a fixed geasynchronous position.
+
+“Sts really a shift in the mar-
+ket,” Mr. Beck said. “What once
+took the size of a car is now the
+size of amicrowave oven, and with
+exactly the same kind of capabili-
+tes.”
+
+Some companies already have
+launched swarms of satellites to
+make observations of Earth. Next
+up are the promised space-based
+internet systems like OneWeband
+SpaceX’s Starlink.
+
+Until now, small spacecraft typ-
+ically hitched a rocket ride along-
+side a larger satellite. That trip is
+cheaper but inconvenient, be-
+cause the schedule is set by the
+main customer. If the big satellite
+is delayed, the smalier ones stay
+on the ground, too. “You just can’t
+go to business like that,” Mr. Beck
+said.
+
+The Electron, Mr. Beck said, is
+capable of lifting more than 60
+percent of the spacecraft that
+headed to orbit last year. By con-
+trast, space analysts wonder how
+much of a market exists for a be-
+hemoth like SpaceX’s Falcon
+Heavy, which had its first spectac-
+ular launch in February.
+
+A Falcon Heavy can lift a pay-
+load 300 times heavier than a
+Rocket Lab Electron, but it costs
+$90 million compared with the
+Electron’s $5 million. Whereas
+SpaceX’s standard Falcon 9 rocket
+has no shortage of customers, the
+Heavy has only announced a half-
+dozen customers for the years to
+come.
+
+The United States military — a
+primary customer for large
+launch vehicles — is also rethink-
+ing its spy satellites. The system
+would be more resilient, some an-
+alysts think, ifits capabilities were
+spread among many smaller sat-
+ellites. Smaller satellites would be
+easier and quicker to replace, and
+an enemy would have a harder
+time destroying all of them.
+
+Pit stops in the space race
+SpaceX could have cornered this
+market a decade ago.
+
+Its first rocket, the Falcon 1, was
+designed to lift about 1,500
+
+pounds. But after just two suc-
+cessful launches, SpaceX aban-
+doned it, focusing on the much
+larger Falcon 9 to serve NASA's
+needs to carry cargo and, eventu-
+ally, astronauts to the Interna-
+tional Space Station.
+
+Jim Cantrell, one of the firstem-
+ployees of SpaceX, said he did not
+understand that decision and left
+the company. In 2015, he started
+Vector Launch Inc., with head-
+quarters in Tucson, Ariz. Its goal
+is to make the Model T of rockets
+— small, cheap, mass-produced.
+
+Vector claims thatitcan sendits
+rackets into orbit from almost any
+place it can set up its mobile
+launch platform, which is basical-
+ly a heavily modified trailer. That
+trailer was inspired by Mr
+Cantrell’s hobby, auto racing, and
+
+JOE RAEDLE/GETTY IMAGES,
+
+many of the company’s employees
+come from the racing world, too.
+
+The company is still aiming to
+meet its goal of getting the first of
+its Vector-R rockets to orbit this
+year, but Mr. Cantrell admitted
+that the schedule might slip again,
+into early 2019. The flight termina-
+tion system — the piece of hard-
+ware that disables the rocket if
+anything goes wrong — is late in
+arriving.
+
+“There are a lot of little things,”
+Mr. Cantrell said. “It drives you
+crazy.”
+
+A prototype was planned for
+suborbital launch from Mojave,
+Calif., in September, but it encoun-
+tered a glitch and the test was
+called off. The crew put the rocket
+ina racecar trailer and drove it to
+Vector’s testing site at Pinal Air-
+
+AHEAD OF THE PACK
+
+Space Angels, a space-business investment firm, is tracking 150 small
+faunch companies. Chad Anderson, Space Angel's chief executive, said
+that although the vast majority of these companies will fait, a small
+number possess the financing and engineering wherewithal to get off the
+ground. Each company on Mr. Anderson's list proffers its own twist in
+
+business plan or capabili
+
+® Vector Launch Inc.
+
+® Virgin Orbit, a piece of Richard Branson's business empire, will drop its
+
+ims for mass production
+
+rockets from the bottom of a 747 at 35,000 feet up
+
+™ Relativity Space plans to 3-D print almost all pieces of its rockets
+
+@ Firefly Aerospace will offer a slightly larger rocket
+
+a bet that the
+
+smail satellites will grow a bit in size and weight
+
+Gilmour Space Technologies is a rare Australian aerospace company
+
+§ Astra Space Inc., which is operating in stealth mode like a Silicon
+
+Valley start-up, saying nothing about what is doing
+
+The Rocket Lab production facility,
+whose rockets cost $5 million to
+produce, compared with $90 million
+for a SpaceX Falcon Heavy rocket.
+
+park, a small airport a half-hour
+outside of Tucson that is sur-
+rounded by 350 acres of shrubby
+desert.
+
+Vector built test stands for fir-
+ings of individual engines as well
+as completed rocket stages. Dur-
+ing a reporter’s recent visit to the
+site, engineers were trouble-
+shooting the launch problems of
+both the prototype rocket and a
+developmental version of its up-
+per-stage engine.
+
+Soon the team will head to the
+Pacific Spaceport Complex, on
+Alaska’s Kodiak Island, for the
+first orbital launch. Next year, Mr.
+Cantrell said, the company hopes
+to put a dozen rockets into space.
+
+Within a few years, he added, it
+could be launching 100 times a
+year, not just from Kodiak but also
+from Vandenberg Air Force Base
+in California and Wallops Island in
+Virginia, where Rocket Lab
+agreed in October to build its sec-
+ond launch complex. Vector is also
+looking for additional launch sites,
+including one by the Sea of Cortez
+in Mexico.
+
+Resurrected rocketry
+
+Tom Markusic, another veteran of
+SpaceX’s early days, also sees an
+opportunity in getting smaller sat-
+ellites to space.
+
+“I didn't feel there was a prop-
+erly sized launch company to ad-
+dress that market,” he said.
+
+Mr. Markusic said that the need
+for stronger antennas and cam-
+eras would ultimately prompt the
+construction of slightly bigger
+small satellites, and that it would
+be beneficial to be able to launch
+several at a time.
+
+He started Firefly in 2014, aim-
+ing to build a rocket, Alpha, that
+would lift a 900-pound payload to
+orbit.
+
+The company grew to 150 em-
+ployees and won a NASA contract.
+But a European investor backed
+out. An American investor also be-
+came skittish, Mr. Markusic said,
+after a SpaceX rocket exploded on
+the launchpad in 2016. Firefly shut
+down, and the employees lost
+their jobs.
+
+At an auction, a Ukraine-born
+entrepreneur, Max Polyakov, one
+of Firefly’s investors, resurrected
+the company. Mr. Markusic took
+the opportunity to rethink the Al-
+
+ROCKET LAB
+
+Atest launch of Electron, a Rocket
+Lab venture, in New Zealand. The
+rocket, a mere 56 feet tall, with a
+maximum total payload of only
+500 pounds, was carrying a
+swarm of small satellites when it
+lifted off on Sunday.
+
+pha rocket, which is now able to
+launch more than 2,000 pounds.
+
+“Alpha is basically Falcon | with
+some better technology,” he said.
+
+Mr. Markusic said his competi-
+tion was not the smaller rockets of
+Rocket Lab, Vector or Virgin Orbit
+but foreign competitors like a gov-
+ernment-subsidized rocket from
+India and commercial endeavors
+in China. But he complimented
+Rocket Lab.
+
+“They’re ahead of everyone
+else,” he said. “I think they de-
+serve a lot of credit.”
+
+Firefly plans to launch its first
+Alpha rocket in December 2019.
+
+Riding the bus to orbit
+
+Not everyone is convinced that
+the market for small satellites will
+be as robust as predicted.
+
+“That equation has weaknesses
+at every step,” said Carissa Chris-
+tensen, founder and chief execu-
+tive of Bryce Space and Technol-
+ogy, an aerospace consulting firm.
+
+‘Three-quarters of venture capi-
+tal-financed companies fail, she
+said, and the same will likely hap-
+pen to the companies aiming to
+put up the small satellites. She
+also is skeptical that space-based
+internet will win against ground-
+based alternatives.
+
+“Publicly, there’s no compelling
+business plans,” she said.
+
+That means that the market for
+small rockets could implode for
+lack of business. She said a key to
+survival would be to tap into the
+needs of the United States govern-
+ment, especially the military. Vir-
+gin Orbit, Vector and Rocket Lab
+were the current front-runners,
+she said.
+
+The small rocket companies
+also have to compete with Space-
+flight Industries, a Seattle com-
+pany that resells empty space on
+larger rockets that is not taken up
+by the main payload. In addition,
+Spaceflight is looking to purchas-
+ing entire rockets launched by
+other companies, including
+Rocket Lab, and selling the pay-
+load space to a range of compa-
+nies heading to a similar orbit.
+
+The first such flight, using a
+SpaceX Falcon 9, is to launch from
+Vandenberg Air Force Base this
+month carrying 70 satellites, in
+what the company compares with
+a bus ride into orbit.
+
+Curt Blake, president of Space-
+flight, said that both approaches
+can work. Buses are cheaper but
+less convenient, and sometimes
+the timely lift from a taxi is worth
+the added cost.
+
+Mr. Anderson of Space Angels
+was aiso optimistic. “The differ-
+ence today is how robust the sec-
+tor is,” he said. “‘fhe sector today
+can handle failures”
+
+While the sector is getting off
+the ground, Rocket Lab doesn’t in-
+tend to waste any more time:
+hoping to quickly follow “It’s Busi-
+ness Time” with a second com-
+mercial launch next month, and
+then a third the month after that.
+
+“We're very focused on the next
+100 rockets, not the next one
+rocket.” Mr. Beck said. “it’s one
+thing to go to orbit. It’s a whole an-
+other thing to go to orbit ona regu-
+lar basis.”
+
+Michael Roston contributed
+reporting.
+
+--- Page 3 ---
+Reproduced with permission of the copyright owner. Further reproduction prohibited without permission.
+
